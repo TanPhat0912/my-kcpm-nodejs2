@@ -3,7 +3,7 @@
     "username": "postgres",
     "password": "postgres",
     "database": "kcpm_nodejs2",
-    "host": "postgresql",
+    "host": "localhost",
     "dialect": "postgres",
     "port": 5432
   },
